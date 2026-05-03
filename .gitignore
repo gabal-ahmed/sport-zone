@@ -1,0 +1,25 @@
+# Sensitive config (عدّل config/database.php بنفسك)
+# config/database.php
+
+# Uploaded images
+assets/images/products/*.jpg
+assets/images/products/*.png
+assets/images/products/*.jpeg
+assets/images/products/*.gif
+assets/images/products/*.webp
+!assets/images/products/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+error_log
